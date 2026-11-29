@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T19:33:25.847Z",
-  "totalCount": 124,
-  "estimatedSavingsUSD": 2461,
+  "updatedAt": "2026-11-29T05:40:09.314Z",
+  "totalCount": 125,
+  "estimatedSavingsUSD": 2476,
   "items": [
     {
       "id": "epic_0623017cf9f341efbe07557f46beb4e8",
@@ -77,6 +77,22 @@
       "startDate": "2026-11-21T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
+    },
+    {
+      "id": "gp_3864",
+      "title": "The Sims 4: Free Maker Packs",
+      "category": "loot",
+      "platform": "PC, Playstation 4, Xbox One",
+      "originalPrice": "$15.00",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b0b2d2319878.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
+      "description": "Get 8 weeks of free content in The Sims 4! From November 26 to January 14, log in to The Sims 4 each day to claim a free Maker Pack from the Marketplace (13 packs total). Don’t miss a day if you want to collect them all!",
+      "instructions": "1. Click the button to visit the Marketplace\r\n2. Login EA Account and select the free Maker Pack\r\n3. Click the button to to claim it or claim via in-game Marketplace.",
+      "expiryDate": "2026-12-14 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-11-28 14:36:03",
+      "source": "GamerPower"
     },
     {
       "id": "gp_3863",
