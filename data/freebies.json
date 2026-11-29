@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T15:04:07.205Z",
+  "updatedAt": "2026-11-29T23:41:58.399Z",
   "totalCount": 125,
-  "estimatedSavingsUSD": 2476,
+  "estimatedSavingsUSD": 2473,
   "items": [
     {
       "id": "epic_0623017cf9f341efbe07557f46beb4e8",
@@ -77,6 +77,22 @@
       "startDate": "2026-11-21T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
+    },
+    {
+      "id": "gp_3865",
+      "title": "OUTBREAK BREAKER (itch.io) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Itch.io, DRM-Free",
+      "originalPrice": "$3.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
+      "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "expiryDate": "2026-12-02 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-11-29 13:24:01",
+      "source": "GamerPower"
     },
     {
       "id": "gp_3864",
@@ -172,22 +188,6 @@
       "expiryDate": "2026-11-30 14:40:09",
       "status": "active",
       "publishedAt": "2026-11-27 06:30:38",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3859",
-      "title": "Vertical Drop Heroes HD Steam Key Giveaway",
-      "category": "juegos",
-      "platform": "PC, Steam",
-      "originalPrice": "$6.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
-      "description": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
-      "instructions": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"activate a Product on Steam\" to redeem your Steam key.",
-      "expiryDate": "2026-11-28 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-11-27 06:19:05",
       "source": "GamerPower"
     },
     {
