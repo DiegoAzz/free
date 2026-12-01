@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T06:14:50.614Z",
-  "totalCount": 125,
-  "estimatedSavingsUSD": 2473,
+  "updatedAt": "2026-12-01T01:04:59.646Z",
+  "totalCount": 123,
+  "estimatedSavingsUSD": 2445,
   "items": [
     {
       "id": "epic_0623017cf9f341efbe07557f46beb4e8",
@@ -172,22 +172,6 @@
       "expiryDate": null,
       "status": "active",
       "publishedAt": "2026-11-27 08:53:52",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3860",
-      "title": "Dead Age 2 (GOG) Giveaway",
-      "category": "juegos",
-      "platform": "PC, GOG, DRM-Free",
-      "originalPrice": "$17.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-      "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
-      "instructions": "1. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page\r\n2. Scroll down until you find the game banner.\r\n3. Click the \"Get it Free\" button and login into your GOG account to unlock the game.",
-      "expiryDate": "2026-11-30 14:40:09",
-      "status": "active",
-      "publishedAt": "2026-11-27 06:30:38",
       "source": "GamerPower"
     },
     {
@@ -524,22 +508,6 @@
       "expiryDate": null,
       "status": "active",
       "publishedAt": "2026-08-03 09:35:39",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_2478",
-      "title": "Boots Quest DX (itch.io) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io",
-      "originalPrice": "$9.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/64cd77c7ac5fe.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway",
-      "description": "Download Boots Quest DX for free on itch.io! Boots Quest DX is a small adventure game with lots of puzzles and items to collect!",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Download directly via itch.io before the offer expires.\r\n3. It´s that easy! Enjoy the game!",
-      "expiryDate": "2026-11-30 23:59:59",
-      "status": "active",
-      "publishedAt": "2026-07-31 12:10:25",
       "source": "GamerPower"
     },
     {
