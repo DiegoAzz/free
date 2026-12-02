@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T01:04:59.646Z",
-  "totalCount": 123,
-  "estimatedSavingsUSD": 2445,
+  "updatedAt": "2026-12-02T01:14:42.821Z",
+  "totalCount": 122,
+  "estimatedSavingsUSD": 2425,
   "items": [
     {
       "id": "epic_0623017cf9f341efbe07557f46beb4e8",
@@ -30,36 +30,6 @@
       "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
       "expiryDate": "2026-12-03T16:00:00.000Z",
       "startDate": "2026-11-26T16:00:00.000Z",
-      "status": "active",
-      "source": "Epic Games"
-    },
-    {
-      "id": "epic_921e40c4c69f4d728914ca2a4f0aa407",
-      "title": "Eternal Threads",
-      "category": "juegos",
-      "platform": "Epic Games (PC)",
-      "originalPrice": "41.499 COP",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg",
-      "claimUrl": "https://store.epicgames.com/es-ES/p/eternal-threads-197169",
-      "description": "Eternal Threads es un juego de rompecabezas narrativo en primera persona de un jugador sobre manipulación temporal, decisiones y consecuencias.",
-      "expiryDate": "2026-12-01T15:00:00.000Z",
-      "startDate": "2026-11-27T16:00:00.000Z",
-      "status": "active",
-      "source": "Epic Games"
-    },
-    {
-      "id": "epic_c76046dddcdb43619c33ce0395941033",
-      "title": "Luftrausers",
-      "category": "juegos",
-      "platform": "Epic Games (PC)",
-      "originalPrice": "20.739 COP",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://cdn1.epicgames.com/spt-assets/85ddeeec9d4243b3a2d78aab87bfae7f/luftrausers-1mxb1.png",
-      "claimUrl": "https://store.epicgames.com/es-ES/p/luftrausers-51e5e9",
-      "description": "The skies are aflame and the seas will overflow with wreckage in Vlambeer’s stylish arcade shooter LUFTRAUSERS! Take to the skies in customized fighter planes to battle battleships, submarines, and rival aces for glory, honor, and high scores.",
-      "expiryDate": "2026-12-01T15:00:00.000Z",
-      "startDate": "2026-11-27T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
     },
@@ -216,7 +186,7 @@
       "thumbnail": "https://www.gamerpower.com/offers/1b/6b08579a35b70.jpg",
       "claimUrl": "https://www.gamerpower.com/open/firestone-free-100-welcome-gift",
       "description": "Log in to Firestone via Epic Games Store between November 26 and December 3 to claim your gift bundle. Each bundle unlocks 200 gems, 35 game tokens, 50 scrolls, 10 common chests and much more!",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library\r\n4. Log into Firestone through the Epic Games until December 3.",
+      "instructions": "1. Click the button to visit the giveaway page.\n2. Login into your Epic Games Store account.\n3. Click the button to add the game to your library\n4. Log into Firestone through the Epic Games Store until December 3.\n5. New players need to reach stage 15 to receive the bundle.",
       "expiryDate": "2026-12-03 23:59:00",
       "status": "active",
       "publishedAt": "2026-11-26 11:00:26",
@@ -1877,6 +1847,21 @@
       "expiryDate": null,
       "status": "active",
       "source": "Figma"
+    },
+    {
+      "id": "epic_921e40c4c69f4d728914ca2a4f0aa407",
+      "title": "Eternal Threads",
+      "category": "juegos",
+      "platform": "Epic Games (PC)",
+      "originalPrice": "41.499 COP",
+      "currentPrice": "Próximamente",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg",
+      "claimUrl": "https://store.epicgames.com/es-ES/p/eternal-threads-197169",
+      "description": "Eternal Threads es un juego de rompecabezas narrativo en primera persona de un jugador sobre manipulación temporal, decisiones y consecuencias.",
+      "expiryDate": "2027-01-07T16:00:00.000Z",
+      "startDate": "2026-12-10T16:00:00.000Z",
+      "status": "upcoming",
+      "source": "Epic Games"
     },
     {
       "id": "epic_be5600439b434624802764f704755cde",
