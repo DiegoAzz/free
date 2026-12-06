@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T05:52:02.903Z",
-  "totalCount": 120,
-  "estimatedSavingsUSD": 2318,
+  "updatedAt": "2026-12-06T15:15:33.107Z",
+  "totalCount": 118,
+  "estimatedSavingsUSD": 2300,
   "items": [
     {
       "id": "epic_72bd05148adb4e2cacb8b2efaa4c0297",
@@ -32,22 +32,6 @@
       "startDate": "2026-11-21T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
-    },
-    {
-      "id": "gp_3872",
-      "title": "DUNK Playtest Steam Key Giveaway",
-      "category": "loot",
-      "platform": "PC, Steam",
-      "originalPrice": "$15.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b11d0c39fa77.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
-      "description": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
-      "instructions": "1. Login into your free Alienware account and click the button to unlock your key.\r\n2. Launch the Steam client and click the Games menu option.\r\n3. Choose \"activate a Product on Steam\" to redeem your Steam key.",
-      "expiryDate": "2026-12-06 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-03 15:27:47",
-      "source": "GamerPower"
     },
     {
       "id": "gp_1294",
@@ -175,22 +159,6 @@
       "expiryDate": "2026-12-14 23:59:00",
       "status": "active",
       "publishedAt": "2026-11-28 14:36:03",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3863",
-      "title": "Lonely in the Winter (itch.io) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io, DRM-Free",
-      "originalPrice": "$2.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "expiryDate": "2026-12-06 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-11-27 18:24:43",
       "source": "GamerPower"
     },
     {
