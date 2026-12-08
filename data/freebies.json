@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T01:17:17.258Z",
-  "totalCount": 117,
-  "estimatedSavingsUSD": 2286,
+  "updatedAt": "2026-12-08T17:41:09.376Z",
+  "totalCount": 116,
+  "estimatedSavingsUSD": 2266,
   "items": [
     {
       "id": "epic_72bd05148adb4e2cacb8b2efaa4c0297",
@@ -63,22 +63,6 @@
       "expiryDate": "2026-12-14 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-07 11:23:04",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_1294",
-      "title": "Die Young (IndieGala) Giveaway",
-      "category": "juegos",
-      "platform": "PC, DRM-Free",
-      "originalPrice": "$19.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/die-young",
-      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
-      "instructions": "1. Login into your free IndieGala account.\r\n2. Scroll down and click the \"Add to Your Library\" button to add the game to your library.\r\n3. Go to \"My Library\" to find your game.",
-      "expiryDate": null,
-      "status": "active",
-      "publishedAt": "2026-12-03 13:09:24",
       "source": "GamerPower"
     },
     {
