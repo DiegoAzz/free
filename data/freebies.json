@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T06:27:29.018Z",
-  "totalCount": 118,
-  "estimatedSavingsUSD": 2300,
+  "updatedAt": "2026-12-08T01:17:17.258Z",
+  "totalCount": 117,
+  "estimatedSavingsUSD": 2286,
   "items": [
     {
       "id": "epic_72bd05148adb4e2cacb8b2efaa4c0297",
@@ -32,6 +32,38 @@
       "startDate": "2026-11-21T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
+    },
+    {
+      "id": "gp_3874",
+      "title": "Zi (Epic Games) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Epic Games Store",
+      "originalPrice": "$8.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "expiryDate": "2026-12-14 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-07 11:29:39",
+      "source": "GamerPower"
+    },
+    {
+      "id": "gp_3873",
+      "title": "Julai (Epic Games) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Epic Games Store",
+      "originalPrice": "$8.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "expiryDate": "2026-12-14 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-07 11:23:04",
+      "source": "GamerPower"
     },
     {
       "id": "gp_1294",
@@ -95,22 +127,6 @@
       "expiryDate": "2026-12-10 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-03 11:00:16",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3825",
-      "title": "MAFIA HOTEL (Epic Games) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Epic Games Store",
-      "originalPrice": "$1.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
-      "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "expiryDate": "2026-12-07 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-03 08:42:48",
       "source": "GamerPower"
     },
     {
@@ -418,22 +434,6 @@
       "source": "GamerPower"
     },
     {
-      "id": "gp_3728",
-      "title": "Reverse: 1999 Bonus Pack Key Giveaway",
-      "category": "loot",
-      "platform": "PC, Android, iOS",
-      "originalPrice": "$15.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6a70992bcc6d9.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway",
-      "description": "Claim your free Reverse: 1999 Bonus Pack Key and unlock in-game items for Reverse: 1999 including Picrasma Candy, Dust and Sharpodonty.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your free Alienware Arena account and click the button to unlock your key.\r\n3. Follow the giveaway instructions to redeem your key.",
-      "expiryDate": null,
-      "status": "active",
-      "publishedAt": "2026-08-03 09:35:39",
-      "source": "GamerPower"
-    },
-    {
       "id": "gp_3719",
       "title": "Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway",
       "category": "loot",
@@ -575,22 +575,6 @@
       "expiryDate": null,
       "status": "active",
       "publishedAt": "2026-05-05 13:07:38",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_1920",
-      "title": "Genshin Impact: New Primogems Codes",
-      "category": "loot",
-      "platform": "PC, Playstation 5, Playstation 4",
-      "originalPrice": "$15.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6324b499e18df.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/genshin-impact-new-primogems-codes",
-      "description": "Grab these NEW Genshin Impact: Primogems Codes before they expire and unlock several in-game items for Genshin Impact including Primogems, ora, Hero's Wit and much more!",
-      "instructions": "1. Click the get button to access the coupon codes list provided by our sister site GamerCoins.\r\n2. Redeem all the codes!\r\n3. Have fun!",
-      "expiryDate": null,
-      "status": "active",
-      "publishedAt": "2026-04-26 13:53:01",
       "source": "GamerPower"
     },
     {
