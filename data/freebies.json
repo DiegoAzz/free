@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T03:14:32.226Z",
-  "totalCount": 116,
-  "estimatedSavingsUSD": 2266,
+  "updatedAt": "2026-12-09T19:58:47.282Z",
+  "totalCount": 117,
+  "estimatedSavingsUSD": 2281,
   "items": [
     {
       "id": "epic_72bd05148adb4e2cacb8b2efaa4c0297",
@@ -32,6 +32,38 @@
       "startDate": "2026-11-21T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
+    },
+    {
+      "id": "gp_3875",
+      "title": "World of Tanks Holiday Ops Bonus Code Giveaway",
+      "category": "loot",
+      "platform": "PC",
+      "originalPrice": "$15.00",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b19a68fbbe18.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway",
+      "description": "Claim your free World of Tanks Holiday Ops Bonus Code and unlock a Tier VIII British Premium heavy tank for 7 days! Plus more!",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your free Alienware Arena account and click the button to unlock your key.\r\n3. Follow the giveaway instructions to redeem your code.",
+      "expiryDate": "2027-01-11 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-09 14:05:51",
+      "source": "GamerPower"
+    },
+    {
+      "id": "gp_1302",
+      "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Steam",
+      "originalPrice": "$14.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Download directly via Steam before 11 Dec.\r\n3. Enjoy your new Steam game!",
+      "expiryDate": "2026-12-11 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-09 13:10:38",
+      "source": "GamerPower"
     },
     {
       "id": "gp_3874",
@@ -767,22 +799,6 @@
       "expiryDate": null,
       "status": "active",
       "publishedAt": "2025-12-15 20:42:13",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3398",
-      "title": "Bethesda Bundle Giveaway",
-      "category": "loot",
-      "platform": "PC",
-      "originalPrice": "$15.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6938dcde2d35c.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/bethesda-bundle-giveaway",
-      "description": "Claim your free Bethesda bundle and unlock in-game items for Fallout 76 and Starfield! This bundle includes the Vault 21 Jumpsuit and Joshua Tree for Fallout 76, along with the Battle-Hardened Beowulf weapon skin for Starfield.",
-      "instructions": "1. Log in to your Bethesda account and opt in to email communications\r\n2. Selected the \"CLAIM NOW\" button\r\n3. Click on the profile icon in the top right corner of the screen\r\n4. Choose “Transaction History” from the drop-down menu, and view the Product Codes tab.",
-      "expiryDate": "2026-12-09 23:59:00",
-      "status": "active",
-      "publishedAt": "2025-12-09 21:37:18",
       "source": "GamerPower"
     },
     {
