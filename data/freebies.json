@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T21:35:01.824Z",
-  "totalCount": 115,
-  "estimatedSavingsUSD": 1970,
+  "updatedAt": "2026-12-13T11:43:50.773Z",
+  "totalCount": 113,
+  "estimatedSavingsUSD": 1950,
   "items": [
     {
       "id": "epic_641526672f1141f68b0c0d2ae293e523",
@@ -32,38 +32,6 @@
       "expiryDate": "2027-01-05 23:59:59",
       "status": "active",
       "publishedAt": "2026-12-11 10:38:44",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3882",
-      "title": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
-      "category": "loot",
-      "platform": "PC, Epic Games Store",
-      "originalPrice": "$9.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b1b4562127e4.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
-      "description": "Score Dying Light: The Beast - Action Hero Essentials (DLC) for free via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the DLC to your library",
-      "expiryDate": "2026-12-12 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-10 19:35:46",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3881",
-      "title": "Dying Light - Hellraid (Epic Games) Giveaway",
-      "category": "loot",
-      "platform": "PC, Epic Games Store",
-      "originalPrice": "$9.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b1b441ce355a.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
-      "description": "Claim your free Dying Light - Hellraid (DLC) via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the DLC to your library",
-      "expiryDate": "2026-12-12 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-10 19:30:20",
       "source": "GamerPower"
     },
     {
