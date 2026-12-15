@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T03:16:25.810Z",
-  "totalCount": 113,
-  "estimatedSavingsUSD": 1950,
+  "updatedAt": "2026-12-15T00:34:47.238Z",
+  "totalCount": 112,
+  "estimatedSavingsUSD": 1929,
   "items": [
     {
       "id": "epic_641526672f1141f68b0c0d2ae293e523",
@@ -17,6 +17,38 @@
       "startDate": "2026-12-10T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
+    },
+    {
+      "id": "gp_3886",
+      "title": "Bunnyhop (Epic Games) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Epic Games Store",
+      "originalPrice": "$4.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+      "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don't let this one hop away!",
+      "instructions": "1. Click the button to visit the giveaway page.\n2. Login into your Epic Games Store account.\n3. Click the button to add the game to your library",
+      "expiryDate": "2026-12-31 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-14 17:50:51",
+      "source": "GamerPower"
+    },
+    {
+      "id": "gp_3843",
+      "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+      "category": "juegos",
+      "platform": "PC, Steam",
+      "originalPrice": "$6.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "description": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
+      "instructions": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key.",
+      "expiryDate": "2026-12-15 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-14 09:06:46",
+      "source": "GamerPower"
     },
     {
       "id": "gp_1482",
@@ -60,7 +92,7 @@
       "thumbnail": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
       "claimUrl": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
       "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "instructions": "1. Click the button to visit the giveaway page.\n2. Login into your Epic Games Store account.\n3. Click the button to add the game to your library",
       "expiryDate": "2026-12-17 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-10 11:04:49",
@@ -131,38 +163,6 @@
       "source": "GamerPower"
     },
     {
-      "id": "gp_3874",
-      "title": "Zi (Epic Games) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Epic Games Store",
-      "originalPrice": "$8.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "expiryDate": "2026-12-14 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-07 11:29:39",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3873",
-      "title": "Julai (Epic Games) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Epic Games Store",
-      "originalPrice": "$8.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
-      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "expiryDate": "2026-12-14 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-07 11:23:04",
-      "source": "GamerPower"
-    },
-    {
       "id": "gp_3871",
       "title": "World of Warships: Holiday Pack Giveaway",
       "category": "loot",
@@ -208,22 +208,6 @@
       "expiryDate": "2026-12-17 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-03 08:28:15",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3864",
-      "title": "The Sims 4: Free Maker Packs",
-      "category": "loot",
-      "platform": "PC, Playstation 4, Xbox One",
-      "originalPrice": "$15.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b0b2d2319878.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
-      "description": "Get 8 weeks of free content in The Sims 4! From November 26 to January 14, log in to The Sims 4 each day to claim a free Maker Pack from the Marketplace (13 packs total). Don’t miss a day if you want to collect them all!",
-      "instructions": "1. Click the button to visit the Marketplace\r\n2. Login EA Account and select the free Maker Pack\r\n3. Click the button to to claim it or claim via in-game Marketplace.",
-      "expiryDate": "2026-12-14 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-11-28 14:36:03",
       "source": "GamerPower"
     },
     {
