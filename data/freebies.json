@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:34:47.238Z",
+  "updatedAt": "2026-12-16T01:54:36.095Z",
   "totalCount": 112,
   "estimatedSavingsUSD": 1929,
   "items": [
@@ -19,6 +19,22 @@
       "source": "Epic Games"
     },
     {
+      "id": "gp_3887",
+      "title": "Courier of the Dead (Epic Games) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Epic Games Store",
+      "originalPrice": "$6.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+      "description": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
+      "instructions": "1. Open the Courier of the Dead page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 3, 2027!",
+      "expiryDate": "2027-01-03 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-15 18:42:05",
+      "source": "GamerPower"
+    },
+    {
       "id": "gp_3886",
       "title": "Bunnyhop (Epic Games) Giveaway",
       "category": "juegos",
@@ -32,22 +48,6 @@
       "expiryDate": "2026-12-31 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-14 17:50:51",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3843",
-      "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
-      "category": "juegos",
-      "platform": "PC, Steam",
-      "originalPrice": "$6.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-      "description": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
-      "instructions": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key.",
-      "expiryDate": "2026-12-15 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-14 09:06:46",
       "source": "GamerPower"
     },
     {
