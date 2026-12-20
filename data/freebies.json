@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T20:53:40.559Z",
-  "totalCount": 120,
-  "estimatedSavingsUSD": 1976,
+  "updatedAt": "2026-12-20T03:41:43.905Z",
+  "totalCount": 119,
+  "estimatedSavingsUSD": 1965,
   "items": [
     {
       "id": "epic_72467132b3e742c79481a79eaf6c9acc",
@@ -19,6 +19,22 @@
       "source": "Epic Games"
     },
     {
+      "id": "gp_3900",
+      "title": "Bebok Invasion (Xbox) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Xbox Series X|S, Xbox One",
+      "originalPrice": "$4.49",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
+      "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
+      "instructions": "1. Open the Bebok Invasion page on the Xbox store.\r\n2. Sign in to your Microsoft/Xbox account.\r\n3. Click \"Get\" to claim it for free.\r\n4. Claim it while it's free, no end date is shown!",
+      "expiryDate": null,
+      "status": "active",
+      "publishedAt": "2026-12-19 18:55:28",
+      "source": "GamerPower"
+    },
+    {
       "id": "gp_3899",
       "title": "1000xRESIST (Epic Games) Giveaway",
       "category": "juegos",
@@ -32,38 +48,6 @@
       "expiryDate": "2026-12-20 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-19 11:06:03",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3898",
-      "title": "Town of illustive (STOVE) Giveaway",
-      "category": "juegos",
-      "platform": "PC",
-      "originalPrice": "$9.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
-      "description": "A town that only appears on Halloween night is waiting. Town of illustive is free to keep on STOVE until December 20. Play as Jenet, a transfer student who takes a dare and gets pulled into the town's legends in this mystery puzzle RPG.",
-      "instructions": "1. Open the Town of illustive page on STOVE.\r\n2. Sign in to your STOVE account.\r\n3. Add the game to your library for free.\r\n4. Make sure to claim it before December 20, 2026!",
-      "expiryDate": "2026-12-20 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-19 11:00:47",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3897",
-      "title": "HITMAN WOA: The Undying Pack (Steam) Giveaway",
-      "category": "loot",
-      "platform": "PC, Steam",
-      "originalPrice": "$4.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b2575b8896ee.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway",
-      "description": "Agent 47 has a new contract, and it costs nothing. The Undying Pack (DLC) for HITMAN World of Assassination is free to keep on Steam until December 19. Unlock cosmetics inspired by The Undying Elusive Target and permanent access to The Oroborous, a three-level Arcade contract. Base game required.",
-      "instructions": "1. Open The Undying Pack page on Steam.\r\n2. Sign in to your Steam account.\r\n3. Click \"Add to Account\" to claim it for free (base game required).\r\n4. Make sure to claim it before December 19, 2026!",
-      "expiryDate": "2026-12-19 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-18 13:07:39",
       "source": "GamerPower"
     },
     {
