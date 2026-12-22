@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T00:03:54.257Z",
-  "totalCount": 116,
-  "estimatedSavingsUSD": 1933,
+  "updatedAt": "2026-12-22T13:29:54.707Z",
+  "totalCount": 118,
+  "estimatedSavingsUSD": 1963,
   "items": [
     {
       "id": "epic_74af9838712c44f7a8c3fd70a42b8acb",
@@ -17,6 +17,38 @@
       "startDate": "2026-12-21T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
+    },
+    {
+      "id": "gp_3905",
+      "title": "Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway",
+      "category": "loot",
+      "platform": "PC, Steam",
+      "originalPrice": "$15.00",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+      "description": "Alienware Arena is giving away free Steam keys for the multiplayer playtest of Teach My Little Sister How To Drive, a chaotic sim where you're trapped in the passenger seat. The playtest ends December 31.",
+      "instructions": "1. Open the giveaway page on Alienware Arena.\r\n2. Create or log in to your Alienware Arena account.\r\n3. Click \"GET KEY\" to get your Steam playtest key.\r\n4. Activate the key on Steam before December 31, 2026!",
+      "expiryDate": "2026-12-31 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-21 22:20:21",
+      "source": "GamerPower"
+    },
+    {
+      "id": "gp_3904",
+      "title": "Let My Family In Playtest (Steam) Key Giveaway",
+      "category": "loot",
+      "platform": "PC, Steam",
+      "originalPrice": "$15.00",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
+      "description": "Family comes first, but should they come in? Alienware Arena is giving away free Steam playtest keys for Let My Family In, a bunker gatekeeper simulator set during an impending nuclear collapse. Investigate desperate survivors, decide who deserves entry, and build a colony that can survive for generations. Keys are limited, so grab one while they last.",
+      "instructions": "1. Open the giveaway page on Alienware Arena.\r\n2. Create or log in to your Alienware Arena account.\r\n3. Click \"GET KEY\" to get your Steam playtest key.\r\n4. Activate the key on Steam via Games > Activate a Product on Steam.",
+      "expiryDate": null,
+      "status": "active",
+      "publishedAt": "2026-12-21 22:13:01",
+      "source": "GamerPower"
     },
     {
       "id": "gp_3903",
