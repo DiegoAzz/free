@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T22:29:04.405Z",
-  "totalCount": 133,
-  "estimatedSavingsUSD": 2095,
+  "updatedAt": "2026-12-26T04:38:40.772Z",
+  "totalCount": 134,
+  "estimatedSavingsUSD": 2109,
   "items": [
     {
       "id": "epic_b147a2be906141109b85a94b5a8d54e0",
@@ -17,6 +17,38 @@
       "startDate": "2026-12-25T16:00:00.000Z",
       "status": "active",
       "source": "Epic Games"
+    },
+    {
+      "id": "gp_3555",
+      "title": "Together After Dark (Epic Games) Giveaway",
+      "category": "juegos",
+      "platform": "PC, Epic Games Store",
+      "originalPrice": "$2.99",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "description": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "expiryDate": "2027-01-02 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-25 21:16:39",
+      "source": "GamerPower"
+    },
+    {
+      "id": "gp_3916",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
+      "category": "loot",
+      "platform": "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S",
+      "originalPrice": "$15.00",
+      "currentPrice": "¡GRATIS!",
+      "thumbnail": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+      "claimUrl": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "description": "Path of Exile 2 players can grab a free Conquerors of Wraeclast Mystery Box, normally 50 points. One per account, and only for accounts created before December 24, 2026. Open the in-game shop to trigger it and the box lands in your Microtransaction Stash.",
+      "instructions": "1. Open the giveaway page for the details.\r\n2. Launch Path of Exile 2 and open the in-game shop (the website shop does not count).\r\n3. The Mystery Box will be added to your Microtransaction Stash, it can take around 30 minutes to appear.\r\n4. Claim it before January 8, 2027!",
+      "expiryDate": "2027-01-08 23:59:00",
+      "status": "active",
+      "publishedAt": "2026-12-25 19:57:38",
+      "source": "GamerPower"
     },
     {
       "id": "gp_3915",
@@ -208,22 +240,6 @@
       "expiryDate": "2027-01-01 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-23 14:20:40",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3765",
-      "title": "Poubelle City (Itch.io) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io, DRM-Free",
-      "originalPrice": "$3.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-      "description": "Download Poubelle City for free via Itch.io! Poubelle City is a 2d narrative adventure game with funny characters.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "expiryDate": "2026-12-25 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-23 11:22:34",
       "source": "GamerPower"
     },
     {
