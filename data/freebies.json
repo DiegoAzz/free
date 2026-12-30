@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T23:06:01.291Z",
-  "totalCount": 130,
-  "estimatedSavingsUSD": 2018,
+  "updatedAt": "2026-12-30T04:58:14.873Z",
+  "totalCount": 129,
+  "estimatedSavingsUSD": 2003,
   "items": [
     {
       "id": "epic_6530149f2d574e2a923fe059027e1473",
@@ -304,22 +304,6 @@
       "expiryDate": "2027-01-05 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-23 08:01:47",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3905",
-      "title": "Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway",
-      "category": "loot",
-      "platform": "PC, Steam",
-      "originalPrice": "$15.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
-      "description": "Alienware Arena is giving away free Steam keys for the multiplayer playtest of Teach My Little Sister How To Drive, a chaotic sim where you're trapped in the passenger seat. The playtest ends December 31.",
-      "instructions": "1. Open the giveaway page on Alienware Arena.\r\n2. Create or log in to your Alienware Arena account.\r\n3. Click \"GET KEY\" to get your Steam playtest key.\r\n4. Activate the key on Steam before December 31, 2026!",
-      "expiryDate": "2026-12-31 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-21 22:20:21",
       "source": "GamerPower"
     },
     {
