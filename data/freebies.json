@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T23:26:05.665Z",
-  "totalCount": 130,
-  "estimatedSavingsUSD": 2028,
+  "updatedAt": "2026-12-31T05:01:43.308Z",
+  "totalCount": 126,
+  "estimatedSavingsUSD": 1995,
   "items": [
     {
       "id": "epic_59e442a7230d4f5ea04d51c79d4eda1e",
@@ -320,22 +320,6 @@
       "expiryDate": "2027-01-05 23:59:00",
       "status": "active",
       "publishedAt": "2026-12-23 08:01:47",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3904",
-      "title": "Let My Family In Playtest (Steam) Key Giveaway",
-      "category": "loot",
-      "platform": "PC, Steam",
-      "originalPrice": "$15.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
-      "description": "Family comes first, but should they come in? Alienware Arena is giving away free Steam playtest keys for Let My Family In, a bunker gatekeeper simulator set during an impending nuclear collapse. Investigate desperate survivors, decide who deserves entry, and build a colony that can survive for generations. Keys are limited, so grab one while they last.",
-      "instructions": "1. Open the giveaway page on Alienware Arena.\r\n2. Create or log in to your Alienware Arena account.\r\n3. Click \"GET KEY\" to get your Steam playtest key.\r\n4. Activate the key on Steam via Games > Activate a Product on Steam.",
-      "expiryDate": null,
-      "status": "active",
-      "publishedAt": "2026-12-21 22:13:01",
       "source": "GamerPower"
     },
     {
@@ -739,38 +723,6 @@
       "source": "GamerPower"
     },
     {
-      "id": "gp_3718",
-      "title": "Deadswitch Combat Vehicle Bundle Steam Key Giveaway",
-      "category": "loot",
-      "platform": "PC, Steam",
-      "originalPrice": "$4.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6a5a2cda80145.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/deadswitch-combat-vehicle-bundle-steam-key-giveaway",
-      "description": "Claim your free Deadswitch Combat Vehicle Bundle (DLC) Steam key. Please note that this DLC giveaway requires the base game and 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP for free every day simply by logging into the website.",
-      "instructions": "1. Log in to your free Alienware account and click the button to unlock your key (10 ARP required).\r\n2. Launch the Steam client and click the Games menu option.\r\n3. Choose \"activate a Product on Steam\" to redeem your Steam key.",
-      "expiryDate": null,
-      "status": "active",
-      "publishedAt": "2026-07-17 09:23:38",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3716",
-      "title": "Dwarven Realms (Steam) Key Giveaway",
-      "category": "juegos",
-      "platform": "PC, Steam",
-      "originalPrice": "$9.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-      "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.",
-      "instructions": "1. Log in to your free Alienware account and click the button to unlock your key (10 ARP required).\r\n2. Launch the Steam client and click the Games menu option.\r\n3. Choose \"activate a Product on Steam\" to redeem your Steam key.",
-      "expiryDate": null,
-      "status": "active",
-      "publishedAt": "2026-07-16 13:15:06",
-      "source": "GamerPower"
-    },
-    {
       "id": "gp_3704",
       "title": "GOALS: AMD Kit Key Giveaway",
       "category": "loot",
@@ -1024,22 +976,6 @@
       "expiryDate": null,
       "status": "active",
       "publishedAt": "2026-02-06 12:32:46",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3482",
-      "title": "Endless Space 2 - Untold Tales DLC (Steam) Giveaway",
-      "category": "loot",
-      "platform": "PC, Steam",
-      "originalPrice": "$2.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/69822af34149c.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/endless-space-2-untold-tales-dlc-steam-giveaway",
-      "description": "Claim your free DLC for Endless Space 2 (limited stock)!",
-      "instructions": "1. Login or create your free Amplitude account.\r\n2. Go to the reward page and link your Steam account.\r\n3. Go back to the reward page and click the button to redeem your reward.",
-      "expiryDate": null,
-      "status": "active",
-      "publishedAt": "2026-02-03 12:05:55",
       "source": "GamerPower"
     },
     {
