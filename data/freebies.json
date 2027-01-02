@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T23:15:26.406Z",
-  "totalCount": 118,
-  "estimatedSavingsUSD": 1916,
+  "updatedAt": "2027-01-02T04:53:18.904Z",
+  "totalCount": 113,
+  "estimatedSavingsUSD": 1903,
   "items": [
     {
       "id": "epic_bc46e442de0b4d2aaf317a947e1c0ce1",
@@ -115,22 +115,6 @@
       "source": "GamerPower"
     },
     {
-      "id": "gp_3913",
-      "title": "Hotdog Killer (Itch.io) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io",
-      "originalPrice": "$3.50",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-      "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-      "instructions": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!",
-      "expiryDate": "2027-01-01 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-25 09:37:18",
-      "source": "GamerPower"
-    },
-    {
       "id": "gp_3914",
       "title": "Labyrinthine Dreams (Itch.io) Giveaway",
       "category": "juegos",
@@ -179,22 +163,6 @@
       "source": "GamerPower"
     },
     {
-      "id": "gp_3628",
-      "title": "Liminal Lane (itch.io) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io, DRM-Free",
-      "originalPrice": "$1.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-      "description": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "expiryDate": "2027-01-01 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-23 14:20:40",
-      "source": "GamerPower"
-    },
-    {
       "id": "gp_3911",
       "title": "Easy as Pi (Itch.io) Giveaway",
       "category": "juegos",
@@ -227,22 +195,6 @@
       "source": "GamerPower"
     },
     {
-      "id": "gp_3771",
-      "title": "Liminal Space Holiday (Itch.io) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io, DRM-Free",
-      "originalPrice": "$3.00",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-      "description": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "expiryDate": "2027-01-01 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-23 09:13:46",
-      "source": "GamerPower"
-    },
-    {
       "id": "gp_3096",
       "title": "Madness Inside (itch.io) Giveaway",
       "category": "juegos",
@@ -256,22 +208,6 @@
       "expiryDate": "2027-12-31 23:59:59",
       "status": "active",
       "publishedAt": "2026-12-23 09:03:43",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3595",
-      "title": "The Lost Painter (itchio) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io, DRM-Free",
-      "originalPrice": "$2.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
-      "description": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "expiryDate": "2027-01-01 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-12-23 08:07:10",
       "source": "GamerPower"
     },
     {
@@ -640,22 +576,6 @@
       "expiryDate": null,
       "status": "active",
       "publishedAt": "2026-07-06 13:58:53",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp_3553",
-      "title": "Sleep Demon (Itchio) Giveaway",
-      "category": "juegos",
-      "platform": "PC, Itch.io, DRM-Free",
-      "originalPrice": "$1.99",
-      "currentPrice": "¡GRATIS!",
-      "thumbnail": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
-      "claimUrl": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-      "description": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "expiryDate": "2027-01-01 23:59:00",
-      "status": "active",
-      "publishedAt": "2026-07-01 20:24:19",
       "source": "GamerPower"
     },
     {
